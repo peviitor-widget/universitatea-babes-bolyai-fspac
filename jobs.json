@@ -1,93 +1,21 @@
 [
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3444263",
-    "title": "REFERENT DE SPECIALITATE ÎN ADMINISTRATIA PUBLICA",
-    "company": "COMPANIA NATIONALA &quot;IMPRIMERIA NATIONALA&quot; SA",
+    "url": "https://www.bestjobs.eu/loc-de-munca/contabil-junior-1446",
+    "title": "Contabil junior",
+    "company": "AGRI MONDO SRL",
     "location": [
-      "BUCURESTI SECTORUL 6",
+      "Tulcea",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-16T12:59:33Z",
-    "status": "verified",
-    "tags": [
-      "proceduri administrative",
-      "acte administrative"
-    ],
-    "matchPercentage": 90,
-    "reason": "Referent în administrația publică cu sub 3 ani experiență, sarcini care folosesc direct procedurile și actele administrative."
-  },
-  {
-    "url": "https://8ore.ro/locuri-de-munca/specialist-achizitii-publice",
-    "title": "Specialist achizitii publice",
-    "company": "DOCTORUL DE DINTI SRL",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-17T15:28:21Z",
-    "status": "tested",
-    "tags": [
-      "achiziții publice",
-      "proceduri administrative"
-    ],
-    "matchPercentage": 88,
-    "reason": "Rol entry-level în achiziții publice, potrivit direct competențelor de proceduri și achiziții publice."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3365515",
-    "title": "EXPERT ACCESARE FONDURI STRUCTURALE SI DE COEZIUNE EUROPENE",
-    "company": "HALLO UP SRL",
-    "location": [
-      "BUCURESTI SECTORUL 1",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-16T13:11:14Z",
-    "status": "verified",
-    "tags": [
-      "proiecte UE",
-      "scriere rapoarte"
-    ],
-    "matchPercentage": 78,
-    "reason": "Accesarea fondurilor structurale europene se potrivește direct cu competențele de proiecte UE și nivelul de experiență este acceptabil."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3441538",
-    "title": "CONSILIER/EXPERT/INSPECTOR/REFERENT/ECONOMIST ÎN ECONOMIE GENERALA",
-    "company": "SPITALUL JUDETEAN DE URGENTA DR FOGOLYAN KRISTOF",
-    "location": [
-      "MUNICIPIUL SFANTU GHEORGHE",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-16T12:59:33Z",
-    "status": "verified",
-    "tags": [
-      "contabilitate",
-      "finanțe publice"
-    ],
-    "matchPercentage": 70,
-    "reason": "Economist în instituție publică, cu studii superioare și zero experiență, valorifică direct contabilitatea instituțiilor bugetare și managementul financiar."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162666109-working-student-technical-project-administration",
-    "title": "Working Student – Technical Project Administration",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-27T16:26:58.831Z",
+    "date": "2026-11-29T07:44:49Z",
     "status": "scraped",
     "tags": [
-      "managementul proiectelor",
-      "managementul calității"
+      "contabilitate",
+      "legislație"
     ],
-    "matchPercentage": 66,
-    "reason": "Administrarea tehnică de proiect implică direct managementul proiectelor, al bugetului și al calității, însă într-un mediu privat, nu public sau non-profit."
+    "matchPercentage": 65,
+    "reason": "Contabil junior entry-level, cu documente de personal, REGES și cunoștințe legislative și contabile."
   },
   {
     "url": "https://www.randstad.ro/locuri-de-munca/junior-contabil-otopeni_otopeni_5530/",
@@ -98,67 +26,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-27T16:05:55.148Z",
+    "date": "2026-11-28T22:35:52.194Z",
     "status": "scraped",
     "tags": [
       "contabilitate",
-      "management financiar"
+      "finanțe"
     ],
     "matchPercentage": 65,
-    "reason": "Rol junior de contabil care utilizează direct cunoștințele de contabilitate și management financiar, deși nu în instituții bugetare."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163653151-junior-managers-program-controlling-area-timisoara",
-    "title": "Junior Managers Program | Controlling Area Timisoara",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Timișoara",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-27T16:26:58.831Z",
-    "status": "scraped",
-    "tags": [
-      "management financiar",
-      "luarea deciziilor"
-    ],
-    "matchPercentage": 62,
-    "reason": "Program trainee junior în controlling, cu relevanță parțială la managementul financiar și deciziile bazate pe date, dar în sectorul privat."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163692859-working-student-paralegal",
-    "title": "Working Student - Paralegal",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-27T16:26:58.831Z",
-    "status": "scraped",
-    "tags": [
-      "interpretarea legislației",
-      "redactarea actelor"
-    ],
-    "matchPercentage": 62,
-    "reason": "Stagiul de paralegal folosește interpretarea legislației și redactarea de documente juridice, dar într-un cadru corporatist, deci potrivirea este parțială."
-  },
-  {
-    "url": "https://www.randstad.ro/locuri-de-munca/junior-specialist-accounting-finance-with-german-bucurestiiasi_bucuresti_5472/",
-    "title": "junior specialist accounting &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; finance with german (bucuresti/iasi)",
-    "company": "RANDSTAD ROMANIA SRL",
-    "location": [
-      "Iași",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-27T16:05:55.147Z",
-    "status": "scraped",
-    "tags": [
-      "management financiar",
-      "limbi străine"
-    ],
-    "matchPercentage": 60,
-    "reason": "Poziție junior în contabilitate și finanțe cu germană, relevantă parțial prin managementul financiar și limba străină, dar axată pe operațiuni bancare private."
+    "reason": "Junior contabil/economist la început de drum într-o echipă financiară, domeniu financiar-contabil parțial relevant."
   }
 ]
