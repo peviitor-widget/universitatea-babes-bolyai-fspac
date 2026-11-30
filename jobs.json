@@ -1,38 +1,52 @@
 [
   {
-    "url": "https://www.bestjobs.eu/loc-de-munca/contabil-junior-1446",
-    "title": "Contabil junior",
-    "company": "AGRI MONDO SRL",
+    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-junior",
+    "title": "Consultant Fonduri Europene Junior",
+    "company": "NEOTRUST LAND S.R.L.",
     "location": [
-      "Tulcea",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-11-29T07:44:49Z",
+    "date": "2026-11-29T21:16:40.547Z",
     "status": "scraped",
     "tags": [
-      "contabilitate",
-      "legislație"
+      "proiecte UE",
+      "scriere proiecte"
     ],
-    "matchPercentage": 65,
-    "reason": "Contabil junior entry-level, cu documente de personal, REGES și cunoștințe legislative și contabile."
+    "matchPercentage": 88,
+    "reason": "Poziția Junior de consultant fonduri UE presupune elaborare de proiecte și dosare de finanțare, exact la nivelul unui absolvent sau student la anii mari."
   },
   {
-    "url": "https://www.randstad.ro/locuri-de-munca/junior-contabil-otopeni_otopeni_5530/",
-    "title": "junior contabil - otopeni",
-    "company": "RANDSTAD ROMANIA SRL",
+    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-2",
+    "title": "Consultant Fonduri Europene",
+    "company": "NEOTRUST LAND S.R.L.",
     "location": [
-      "Otopeni",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-11-28T22:35:52.194Z",
+    "date": "2026-11-29T21:16:40.547Z",
     "status": "scraped",
     "tags": [
-      "contabilitate",
-      "finanțe"
+      "proiecte UE",
+      "scriere proiecte"
+    ],
+    "matchPercentage": 82,
+    "reason": "Elaborarea proiectelor, planurilor de afacere și dosarelor de finanțare UE corespunde competențelor de proiecte europene, fără cerință de nivel senior."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3411188",
+    "title": "SPECIALIST IN ACHIZITII",
+    "company": "CALIPSO SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:56:43.071Z",
+    "status": "scraped",
+    "tags": [
+      "achiziții"
     ],
     "matchPercentage": 65,
-    "reason": "Junior contabil/economist la început de drum într-o echipă financiară, domeniu financiar-contabil parțial relevant."
+    "reason": "Profilul de specialist achiziții cu studii superioare și sub 3 ani experiență folosește direct procedurile de achiziție, deși într-o firmă privată."
   }
 ]
