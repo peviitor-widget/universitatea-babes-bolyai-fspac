@@ -10,43 +10,44 @@
     "date": "2026-11-29T21:16:40.547Z",
     "status": "scraped",
     "tags": [
-      "proiecte UE",
-      "scriere proiecte"
+      "Proiecte UE",
+      "Scriere proiecte"
     ],
-    "matchPercentage": 88,
-    "reason": "Poziția Junior de consultant fonduri UE presupune elaborare de proiecte și dosare de finanțare, exact la nivelul unui absolvent sau student la anii mari."
+    "matchPercentage": 85,
+    "reason": "Rol junior în fonduri europene, potrivit pentru elaborarea proiectelor și dosarelor de finanțare."
   },
   {
-    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-2",
-    "title": "Consultant Fonduri Europene",
-    "company": "NEOTRUST LAND S.R.L.",
+    "url": "https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Research-Executive---Public-Sector---Charities_JR1171",
+    "title": "Research Executive - Public Sector &amp; Charities",
+    "company": "YOUGOV CP ROMANIA S.R.L.",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.547Z",
+    "date": "2026-11-30T18:29:00.007Z",
     "status": "scraped",
     "tags": [
-      "proiecte UE",
-      "scriere proiecte"
+      "politici publice",
+      "cercetare socială"
     ],
     "matchPercentage": 82,
-    "reason": "Elaborarea proiectelor, planurilor de afacere și dosarelor de finanțare UE corespunde competențelor de proiecte europene, fără cerință de nivel senior."
+    "reason": "Cercetare aplicată pe sector public și politici sociale, folosind metode de cercetare, analiză de date și raportare, la nivel entry-level."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3411188",
-    "title": "SPECIALIST IN ACHIZITII",
-    "company": "CALIPSO SRL",
+    "url": "https://scandia.ro/joburi/expert-achizitii-publice",
+    "title": "Expert Achizitii Publice",
+    "company": "SCANDIA FOOD SRL",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T20:56:43.071Z",
+    "date": "2026-11-29T20:57:48.538Z",
     "status": "scraped",
     "tags": [
-      "achiziții"
+      "achiziții publice",
+      "management proiecte"
     ],
     "matchPercentage": 65,
-    "reason": "Profilul de specialist achiziții cu studii superioare și sub 3 ani experiență folosește direct procedurile de achiziție, deși într-o firmă privată."
+    "reason": "Sarcinile vizează direct achizițiile publice și managementul proiectelor de achiziție, deși titlul de 'Expert' poate implica experiență."
   }
 ]
