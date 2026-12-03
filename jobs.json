@@ -10,44 +10,63 @@
     "date": "2026-11-29T21:16:40.547Z",
     "status": "scraped",
     "tags": [
-      "Proiecte UE",
-      "Scriere proiecte"
+      "fonduri UE",
+      "elaborare proiecte"
     ],
     "matchPercentage": 85,
-    "reason": "Rol junior în fonduri europene, potrivit pentru elaborarea proiectelor și dosarelor de finanțare."
+    "reason": "Pozitie junior de consultant fonduri europene, domeniu direct si nivel potrivit."
   },
   {
-    "url": "https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Research-Executive---Public-Sector---Charities_JR1171",
-    "title": "Research Executive - Public Sector &amp; Charities",
-    "company": "YOUGOV CP ROMANIA S.R.L.",
+    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-2",
+    "title": "Consultant Fonduri Europene",
+    "company": "NEOTRUST LAND S.R.L.",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-30T18:29:00.007Z",
+    "date": "2026-11-29T21:16:40.547Z",
     "status": "scraped",
     "tags": [
-      "politici publice",
-      "cercetare socială"
+      "fonduri UE",
+      "proiecte"
     ],
-    "matchPercentage": 82,
-    "reason": "Cercetare aplicată pe sector public și politici sociale, folosind metode de cercetare, analiză de date și raportare, la nivel entry-level."
+    "matchPercentage": 72,
+    "reason": "Consultant fonduri europene cu elaborare proiecte si dosare de finantare, potrivire directa pe nivel mid."
   },
   {
-    "url": "https://scandia.ro/joburi/expert-achizitii-publice",
-    "title": "Expert Achizitii Publice",
-    "company": "SCANDIA FOOD SRL",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/KHPFmUUU0M",
+    "title": "Specialist Achizitii",
+    "company": "ELECTROGRUP SA",
     "location": [
-      "România"
+      "Cluj-Napoca",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T20:57:48.538Z",
+    "date": "2026-12-02T01:38:19Z",
     "status": "scraped",
     "tags": [
-      "achiziții publice",
-      "management proiecte"
+      "achiziții",
+      "negociere"
     ],
     "matchPercentage": 65,
-    "reason": "Sarcinile vizează direct achizițiile publice și managementul proiectelor de achiziție, deși titlul de 'Expert' poate implica experiență."
+    "reason": "Specialist achizitii cu cereri de oferta, evaluare si negociere, potrivire partiala pe competenta de achizitii."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3459926",
+    "title": "SPECIALIST IN ACHIZITII",
+    "company": "DIVINGARDEN SRL",
+    "location": [
+      "Beiuș",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.909Z",
+    "status": "scraped",
+    "tags": [
+      "achiziții",
+      "proceduri"
+    ],
+    "matchPercentage": 60,
+    "reason": "Specialist achizitii cu experienta putina, potrivire partiala pe competenta de achizitii."
   }
 ]
