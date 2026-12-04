@@ -7,14 +7,32 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.547Z",
+    "date": "2026-12-03T17:59:32.063Z",
     "status": "scraped",
     "tags": [
-      "fonduri UE",
-      "elaborare proiecte"
+      "proiecte UE",
+      "scriere rapoarte"
+    ],
+    "matchPercentage": 88,
+    "reason": "Rol junior de consultanță în fonduri europene, potrivit pentru elaborarea proiectelor și dosarelor de finanțare UE."
+  },
+  {
+    "url": "https://harrison.ro/cariere/job/consultant-in-management-scim",
+    "title": "Consultant in management SCIM",
+    "company": "HARRISON CONSULTING &amp; MANAGEMENT SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.954Z",
+    "status": "scraped",
+    "tags": [
+      "management public",
+      "proceduri administrative"
     ],
     "matchPercentage": 85,
-    "reason": "Pozitie junior de consultant fonduri europene, domeniu direct si nivel potrivit."
+    "reason": "Consultant în management SCIM pentru instituții publice, cu aplicare directă pe proceduri, control intern și management public."
   },
   {
     "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-2",
@@ -24,32 +42,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.547Z",
+    "date": "2026-12-03T17:59:32.062Z",
     "status": "scraped",
     "tags": [
-      "fonduri UE",
-      "proiecte"
+      "proiecte UE",
+      "scriere rapoarte"
     ],
-    "matchPercentage": 72,
-    "reason": "Consultant fonduri europene cu elaborare proiecte si dosare de finantare, potrivire directa pe nivel mid."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/KHPFmUUU0M",
-    "title": "Specialist Achizitii",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:38:19Z",
-    "status": "scraped",
-    "tags": [
-      "achiziții",
-      "negociere"
-    ],
-    "matchPercentage": 65,
-    "reason": "Specialist achizitii cu cereri de oferta, evaluare si negociere, potrivire partiala pe competenta de achizitii."
+    "matchPercentage": 82,
+    "reason": "Rol de consultant fonduri europene cu responsabilități de elaborare proiecte și dosare de finanțare, potrivit domeniului."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3459926",
@@ -60,13 +60,46 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T07:37:12.909Z",
+    "date": "2026-12-03T17:59:31.880Z",
     "status": "scraped",
     "tags": [
-      "achiziții",
-      "proceduri"
+      "achiziții publice"
     ],
-    "matchPercentage": 60,
-    "reason": "Specialist achizitii cu experienta putina, potrivire partiala pe competenta de achizitii."
+    "matchPercentage": 78,
+    "reason": "Specialist achiziții cu experiență sub 3 ani, domeniu direct relevant."
+  },
+  {
+    "url": "https://scandia.ro/joburi/expert-achizitii-publice",
+    "title": "Expert Achizitii Publice",
+    "company": "SCANDIA FOOD SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.828Z",
+    "status": "scraped",
+    "tags": [
+      "achiziții publice",
+      "managementul proiectelor"
+    ],
+    "matchPercentage": 70,
+    "reason": "Domeniul achizițiilor publice se potrivește direct, deși titlul de expert presupune experiență incertă."
+  },
+  {
+    "url": "https://www.accace.ro/jobs/junior-tax-consultant",
+    "title": "Junior Tax Consultant",
+    "company": "ACCACE SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.034Z",
+    "status": "scraped",
+    "tags": [
+      "finanțe publice",
+      "legislație"
+    ],
+    "matchPercentage": 68,
+    "reason": "Consultant fiscal junior pentru studenți/absolvenți, folosește finanțe, contabilitate și interpretarea legislației."
   }
 ]
