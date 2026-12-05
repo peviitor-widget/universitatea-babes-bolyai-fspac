@@ -11,28 +11,10 @@
     "status": "scraped",
     "tags": [
       "proiecte UE",
-      "scriere rapoarte"
+      "scriere proiecte"
     ],
-    "matchPercentage": 88,
-    "reason": "Rol junior de consultanță în fonduri europene, potrivit pentru elaborarea proiectelor și dosarelor de finanțare UE."
-  },
-  {
-    "url": "https://harrison.ro/cariere/job/consultant-in-management-scim",
-    "title": "Consultant in management SCIM",
-    "company": "HARRISON CONSULTING &amp; MANAGEMENT SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.954Z",
-    "status": "scraped",
-    "tags": [
-      "management public",
-      "proceduri administrative"
-    ],
-    "matchPercentage": 85,
-    "reason": "Consultant în management SCIM pentru instituții publice, cu aplicare directă pe proceduri, control intern și management public."
+    "matchPercentage": 90,
+    "reason": "Rol junior de consultant fonduri UE cu elaborare de proiecte, dosare și cereri de finanțare, direct potrivit competențelor."
   },
   {
     "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-2",
@@ -46,27 +28,10 @@
     "status": "scraped",
     "tags": [
       "proiecte UE",
-      "scriere rapoarte"
+      "scriere proiecte"
     ],
-    "matchPercentage": 82,
-    "reason": "Rol de consultant fonduri europene cu responsabilități de elaborare proiecte și dosare de finanțare, potrivit domeniului."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3459926",
-    "title": "SPECIALIST IN ACHIZITII",
-    "company": "DIVINGARDEN SRL",
-    "location": [
-      "Beiuș",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.880Z",
-    "status": "scraped",
-    "tags": [
-      "achiziții publice"
-    ],
-    "matchPercentage": 78,
-    "reason": "Specialist achiziții cu experiență sub 3 ani, domeniu direct relevant."
+    "matchPercentage": 85,
+    "reason": "Rol de consultant fonduri UE fără cerințe senior, cu elaborare de proiecte și dosare de finanțare, la nivel entry/mid."
   },
   {
     "url": "https://scandia.ro/joburi/expert-achizitii-publice",
@@ -82,24 +47,97 @@
       "achiziții publice",
       "managementul proiectelor"
     ],
-    "matchPercentage": 70,
-    "reason": "Domeniul achizițiilor publice se potrivește direct, deși titlul de expert presupune experiență incertă."
+    "matchPercentage": 82,
+    "reason": "Rolul vizează direct managementul proiectelor de achiziții publice, valorificând competențele de achiziții și legislație."
   },
   {
-    "url": "https://www.accace.ro/jobs/junior-tax-consultant",
-    "title": "Junior Tax Consultant",
-    "company": "ACCACE SRL",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3220635",
+    "title": "ASISTENT MANAGER",
+    "company": "IMASOFT STUDIO SRL",
     "location": [
-      "România"
+      "Galați",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:32.034Z",
+    "date": "2026-12-05T01:59:48.787Z",
     "status": "scraped",
     "tags": [
-      "finanțe publice",
-      "legislație"
+      "managementul proiectelor",
+      "achiziții publice"
     ],
     "matchPercentage": 68,
-    "reason": "Consultant fiscal junior pentru studenți/absolvenți, folosește finanțe, contabilitate și interpretarea legislației."
+    "reason": "Asistent manager cu sarcini de management al proiectelor, rapoarte tehnico-financiare și organizarea achizițiilor, la nivel entry sub 3 ani."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/KHPFmUUU0M",
+    "title": "Specialist Achizitii",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:30:16Z",
+    "status": "scraped",
+    "tags": [
+      "achiziții",
+      "proceduri achiziție"
+    ],
+    "matchPercentage": 66,
+    "reason": "Rol de achiziții cu RFI/RFQ/RFP, evaluare oferte și negociere, aplicând direct competențele de achiziții."
+  },
+  {
+    "url": "https://www.randstad.ro/locuri-de-munca/junior-contabil-otopeni_otopeni_5530/",
+    "title": "junior contabil - otopeni",
+    "company": "RANDSTAD ROMANIA SRL",
+    "location": [
+      "Otopeni",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:18:08.766Z",
+    "status": "scraped",
+    "tags": [
+      "contabilitate",
+      "management financiar"
+    ],
+    "matchPercentage": 65,
+    "reason": "Post junior de contabilitate, parțial relevant prin competențele financiar-contabile."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3459926",
+    "title": "SPECIALIST IN ACHIZITII",
+    "company": "DIVINGARDEN SRL",
+    "location": [
+      "Beiuș",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.880Z",
+    "status": "scraped",
+    "tags": [
+      "achiziții",
+      "proceduri achiziție"
+    ],
+    "matchPercentage": 62,
+    "reason": "Specialist achiziții sub 3 ani experiență, folosind direct competențele de achiziții și proceduri."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163653151-junior-managers-program-controlling-area-timisoara",
+    "title": "Junior Managers Program | Controlling Area Timisoara",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Timișoara",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:35:34.203Z",
+    "status": "scraped",
+    "tags": [
+      "management financiar",
+      "decizii bazate pe date"
+    ],
+    "matchPercentage": 62,
+    "reason": "Program junior în controlling financiar, potrivit parțial pentru competențele de management financiar și decizii bazate pe date."
   }
 ]
