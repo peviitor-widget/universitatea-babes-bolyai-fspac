@@ -1,74 +1,5 @@
 [
   {
-    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-junior",
-    "title": "Consultant Fonduri Europene Junior",
-    "company": "NEOTRUST LAND S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.063Z",
-    "status": "scraped",
-    "tags": [
-      "proiecte UE",
-      "scriere proiecte"
-    ],
-    "matchPercentage": 90,
-    "reason": "Rol junior de consultant fonduri UE cu elaborare de proiecte, dosare și cereri de finanțare, direct potrivit competențelor."
-  },
-  {
-    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-2",
-    "title": "Consultant Fonduri Europene",
-    "company": "NEOTRUST LAND S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.062Z",
-    "status": "scraped",
-    "tags": [
-      "proiecte UE",
-      "scriere proiecte"
-    ],
-    "matchPercentage": 85,
-    "reason": "Rol de consultant fonduri UE fără cerințe senior, cu elaborare de proiecte și dosare de finanțare, la nivel entry/mid."
-  },
-  {
-    "url": "https://scandia.ro/joburi/expert-achizitii-publice",
-    "title": "Expert Achizitii Publice",
-    "company": "SCANDIA FOOD SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.828Z",
-    "status": "scraped",
-    "tags": [
-      "achiziții publice",
-      "managementul proiectelor"
-    ],
-    "matchPercentage": 82,
-    "reason": "Rolul vizează direct managementul proiectelor de achiziții publice, valorificând competențele de achiziții și legislație."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3220635",
-    "title": "ASISTENT MANAGER",
-    "company": "IMASOFT STUDIO SRL",
-    "location": [
-      "Galați",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T01:59:48.787Z",
-    "status": "scraped",
-    "tags": [
-      "managementul proiectelor",
-      "achiziții publice"
-    ],
-    "matchPercentage": 68,
-    "reason": "Asistent manager cu sarcini de management al proiectelor, rapoarte tehnico-financiare și organizarea achizițiilor, la nivel entry sub 3 ani."
-  },
-  {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/KHPFmUUU0M",
     "title": "Specialist Achizitii",
     "company": "ELECTROGRUP SA",
@@ -77,50 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
+    "date": "2026-12-05T15:21:22Z",
     "status": "scraped",
     "tags": [
-      "achiziții",
-      "proceduri achiziție"
-    ],
-    "matchPercentage": 66,
-    "reason": "Rol de achiziții cu RFI/RFQ/RFP, evaluare oferte și negociere, aplicând direct competențele de achiziții."
-  },
-  {
-    "url": "https://www.randstad.ro/locuri-de-munca/junior-contabil-otopeni_otopeni_5530/",
-    "title": "junior contabil - otopeni",
-    "company": "RANDSTAD ROMANIA SRL",
-    "location": [
-      "Otopeni",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-04T14:18:08.766Z",
-    "status": "scraped",
-    "tags": [
-      "contabilitate",
-      "management financiar"
+      "achiziții publice",
+      "negociere"
     ],
     "matchPercentage": 65,
-    "reason": "Post junior de contabilitate, parțial relevant prin competențele financiar-contabile."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3459926",
-    "title": "SPECIALIST IN ACHIZITII",
-    "company": "DIVINGARDEN SRL",
-    "location": [
-      "Beiuș",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.880Z",
-    "status": "scraped",
-    "tags": [
-      "achiziții",
-      "proceduri achiziție"
-    ],
-    "matchPercentage": 62,
-    "reason": "Specialist achiziții sub 3 ani experiență, folosind direct competențele de achiziții și proceduri."
+    "reason": "Rol de achiziții cu RFI/RFQ/RFP, evaluare oferte și negociere, folosind direct competențele de achiziții."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163653151-junior-managers-program-controlling-area-timisoara",
@@ -131,13 +26,49 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:35:34.203Z",
+    "date": "2026-12-05T15:26:02.787Z",
     "status": "scraped",
     "tags": [
       "management financiar",
       "decizii bazate pe date"
     ],
+    "matchPercentage": 65,
+    "reason": "Program junior în controlling/finanțe corporative, potrivire parțială cu competențele financiare."
+  },
+  {
+    "url": "https://gaminvest.ro/ro/cariere/contabil-junior-birou-oradea-2",
+    "title": "Contabil junior — birou Oradea",
+    "company": "GAMINVEST SRL",
+    "location": [
+      "Oradea",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-05T15:04:21.985Z",
+    "status": "scraped",
+    "tags": [
+      "contabilitate",
+      "legislație"
+    ],
     "matchPercentage": 62,
-    "reason": "Program junior în controlling financiar, potrivit parțial pentru competențele de management financiar și decizii bazate pe date."
+    "reason": "Contabil junior, potrivire parțială prin competențele de contabilitate și legislație."
+  },
+  {
+    "url": "https://www.randstad.ro/locuri-de-munca/junior-contabil-otopeni_otopeni_5530/",
+    "title": "junior contabil - otopeni",
+    "company": "RANDSTAD ROMANIA SRL",
+    "location": [
+      "Otopeni",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-05T15:11:39.255Z",
+    "status": "scraped",
+    "tags": [
+      "contabilitate",
+      "finanțe"
+    ],
+    "matchPercentage": 60,
+    "reason": "Contabil junior, potrivire parțială prin competențele de contabilitate și finanțe."
   }
 ]
