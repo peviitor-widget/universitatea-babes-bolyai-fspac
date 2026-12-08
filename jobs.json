@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163653151-junior-managers-program-controlling-area-timisoara",
+    "title": "Junior Managers Program | Controlling Area Timisoara",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Timișoara",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:55:16.753Z",
+    "status": "scraped",
+    "tags": [
+      "finanțe publice",
+      "evaluare performanță"
+    ],
+    "matchPercentage": 62,
+    "reason": "Program junior pentru absolvenți în controlling financiar, potrivire parțială pe finanțe și analiză."
+  },
+  {
+    "url": "https://www.randstad.ro/locuri-de-munca/junior-contabil-otopeni_otopeni_5530/",
+    "title": "junior contabil - otopeni",
+    "company": "RANDSTAD ROMANIA SRL",
+    "location": [
+      "Otopeni",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:23:45.182Z",
+    "status": "scraped",
+    "tags": [
+      "contabilitate",
+      "finanțe"
+    ],
+    "matchPercentage": 60,
+    "reason": "Contabil junior entry-level, potrivire parțială pe competențe de contabilitate și finanțe."
+  },
+  {
+    "url": "https://gaminvest.ro/ro/cariere/contabil-junior-birou-oradea-2",
+    "title": "Contabil junior — birou Oradea",
+    "company": "GAMINVEST SRL",
+    "location": [
+      "Oradea",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:13:59.635Z",
+    "status": "scraped",
+    "tags": [
+      "contabilitate",
+      "finanțe"
+    ],
+    "matchPercentage": 60,
+    "reason": "Contabil junior entry-level, potrivire parțială pe contabilitate, deși în firmă privată."
+  }
+]
