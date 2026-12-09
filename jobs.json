@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/KHPFmUUU0M",
+    "title": "Specialist Achizitii",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:52:24Z",
+    "status": "scraped",
+    "tags": [
+      "achiziții",
+      "evaluare oferte"
+    ],
+    "matchPercentage": 65,
+    "reason": "Rol de achiziții care aplică direct proceduri de procurare, evaluare și negociere a ofertelor."
+  },
+  {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163653151-junior-managers-program-controlling-area-timisoara",
     "title": "Junior Managers Program | Controlling Area Timisoara",
     "company": "ROBERT BOSCH SRL",
@@ -8,14 +26,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:55:16.753Z",
+    "date": "2026-12-08T17:57:59.115Z",
     "status": "scraped",
     "tags": [
-      "finanțe publice",
-      "evaluare performanță"
+      "management financiar",
+      "contabilitate"
     ],
-    "matchPercentage": 62,
-    "reason": "Program junior pentru absolvenți în controlling financiar, potrivire parțială pe finanțe și analiză."
+    "matchPercentage": 63,
+    "reason": "Program junior de controlling/finanțe pentru absolvenți, nivel potrivit și domeniu financiar parțial."
   },
   {
     "url": "https://www.randstad.ro/locuri-de-munca/junior-contabil-otopeni_otopeni_5530/",
@@ -26,14 +44,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:23:45.182Z",
+    "date": "2026-12-08T17:37:56.043Z",
     "status": "scraped",
     "tags": [
       "contabilitate",
-      "finanțe"
+      "finanțe publice"
     ],
-    "matchPercentage": 60,
-    "reason": "Contabil junior entry-level, potrivire parțială pe competențe de contabilitate și finanțe."
+    "matchPercentage": 61,
+    "reason": "Contabil junior entry-level, folosește competențe de contabilitate și finanțe, potrivire parțială."
   },
   {
     "url": "https://gaminvest.ro/ro/cariere/contabil-junior-birou-oradea-2",
@@ -44,13 +62,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:13:59.635Z",
+    "date": "2026-12-08T17:33:50.523Z",
     "status": "scraped",
     "tags": [
       "contabilitate",
-      "finanțe"
+      "finanțe publice"
     ],
-    "matchPercentage": 60,
-    "reason": "Contabil junior entry-level, potrivire parțială pe contabilitate, deși în firmă privată."
+    "matchPercentage": 61,
+    "reason": "Contabil junior entry-level în firmă privată, folosește competențe de contabilitate, potrivire parțială."
   }
 ]
