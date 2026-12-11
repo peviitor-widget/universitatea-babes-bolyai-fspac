@@ -1,5 +1,22 @@
 [
   {
+    "url": "https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Zurich-Switzerland/Trainee-in-der-Sozialforschung--befristet-auf-1-Jahr-_JR0880",
+    "title": "Trainee in der Sozialforschung (befristet auf 1 Jahr)",
+    "company": "YOUGOV CP ROMANIA S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-11T19:42:10.872Z",
+    "status": "scraped",
+    "tags": [
+      "cercetare",
+      "rapoarte"
+    ],
+    "matchPercentage": 72,
+    "reason": "Trainee în cercetare socială (date, rapoarte, politici sociale) este parțial aliniat cu metodele de cercetare și analiza de politici."
+  },
+  {
     "url": "https://www.randstad.ro/locuri-de-munca/junior-contabil-otopeni_otopeni_5530/",
     "title": "junior contabil - otopeni",
     "company": "RANDSTAD ROMANIA SRL",
@@ -8,31 +25,49 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T19:56:34.203Z",
+    "date": "2026-12-10T21:56:58.016Z",
     "status": "scraped",
     "tags": [
       "contabilitate",
       "finanțe"
     ],
-    "matchPercentage": 65,
-    "reason": "Contabilitate junior folosește competențe financiar-contabile, potrivire parțială de domeniu și nivel."
+    "matchPercentage": 68,
+    "reason": "Post junior de contabil care folosește direct competențele de contabilitate și finanțe, la un nivel potrivit începătorilor."
   },
   {
-    "url": "https://gaminvest.ro/ro/cariere/contabil-junior-birou-oradea-2",
-    "title": "Contabil junior — birou Oradea",
-    "company": "GAMINVEST SRL",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163653151-junior-managers-program-controlling-area-timisoara",
+    "title": "Junior Managers Program | Controlling Area Timisoara",
+    "company": "ROBERT BOSCH SRL",
     "location": [
-      "Oradea",
+      "Timișoara",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T19:52:13.455Z",
+    "date": "2026-12-10T22:15:46.695Z",
     "status": "scraped",
     "tags": [
-      "contabilitate",
-      "finanțe"
+      "management financiar",
+      "decizii bazate pe date"
     ],
     "matchPercentage": 62,
-    "reason": "Contabilitate junior cu înregistrări și raportări fiscale, potrivire parțială pe finanțe/contabilitate."
+    "reason": "Program junior de controlling financiar cu raportare și decizii bazate pe date, potrivit parțial cu competențele de management financiar."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163692859-working-student-paralegal",
+    "title": "Working Student - Paralegal",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T22:15:46.695Z",
+    "status": "scraped",
+    "tags": [
+      "interpretare legislație",
+      "etică"
+    ],
+    "matchPercentage": 60,
+    "reason": "Internship paralegal care presupune interpretarea legislației, potrivire parțială cu competențele juridice și etice din administrația publică."
   }
 ]
